@@ -1,5 +1,5 @@
 // Details zu Fehlern landen nur im Server-Log, nie beim Besucher.
-const GENERIC_ERROR = 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie mich an: 0175 4954089.';
+const GENERIC_ERROR = 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie uns an: 0175 4954089.';
 
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {

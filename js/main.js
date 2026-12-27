@@ -78,7 +78,7 @@ if (contactForm) {
         showStatus('Vielen Dank! Ihre Anfrage wurde gesendet.', 'success');
         contactForm.reset();
       } else {
-        showStatus(data.error || 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie mich an: 0175 4954089.', 'error');
+        showStatus(data.error || 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie uns an: 0175 4954089.', 'error');
       }
     } catch {
       showStatus('Verbindungsfehler. Bitte versuchen Sie es erneut.', 'error');
