@@ -17,6 +17,7 @@ function toggleMenu(open) {
   hamburger.setAttribute('aria-expanded', String(open));
   mobileMenu.classList.toggle('open', open);
   mobileMenu.setAttribute('aria-hidden', String(!open));
+  mobileMenu.inert = !open; // geschlossenes Menü ist per Tastatur nicht erreichbar
   document.body.style.overflow = open ? 'hidden' : '';
 }
 
@@ -40,7 +41,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') toggleMenu(false);
 });
 
-// Contact form — send via Resend API
+// Contact form: send via Resend API
 const contactForm = document.getElementById('contact-form');
 const formStatus  = document.getElementById('form-status');
 const btnSubmit   = document.getElementById('btn-submit');
@@ -53,6 +54,7 @@ if (contactForm) {
     const telefon  = document.getElementById('telefon').value.trim();
     const email    = document.getElementById('email').value.trim();
     const nachricht = document.getElementById('nachricht').value.trim();
+    const website   = document.getElementById('website')?.value || ''; // Honeypot
 
     if (!name || !telefon || !email || !nachricht) {
       showStatus('Bitte alle Pflichtfelder ausfüllen.', 'error');
@@ -67,17 +69,16 @@ if (contactForm) {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, telefon, email, nachricht }),
+        body: JSON.stringify({ name, telefon, email, nachricht, website }),
       });
 
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
 
       if (res.ok) {
         showStatus('Vielen Dank! Ihre Anfrage wurde gesendet.', 'success');
         contactForm.reset();
       } else {
-        const msg = data.detail ? `${data.error} (${data.detail})` : (data.error || 'Fehler beim Senden.');
-        showStatus(msg, 'error');
+        showStatus(data.error || 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie mich an: 0175 4954089.', 'error');
       }
     } catch {
       showStatus('Verbindungsfehler. Bitte versuchen Sie es erneut.', 'error');

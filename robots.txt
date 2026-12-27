@@ -3,7 +3,9 @@
 # (ChatGPT/OpenAI, Claude/Anthropic, Perplexity, Google AI Overviews/Gemini, Apple).
 # Strategie: ALLES erlauben. Ein lokaler Handwerksbetrieb will gefunden und
 # zitiert werden – jede Sperre kostet hier Reichweite.
-# Stand: 2026
+# Hinweis: Ein Bot folgt nur seinem eigenen Block, daher steht
+# "Disallow: /api/" in jedem Block.
+# Stand: Dezember 2026
 
 # ============================================================
 # 1) Alle klassischen Suchmaschinen (Google, Bing, DuckDuckGo …)
@@ -18,12 +20,15 @@ Disallow: /api/
 # ============================================================
 User-agent: GPTBot
 Allow: /
+Disallow: /api/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /api/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /api/
 
 # ============================================================
 # 3) Anthropic / Claude
@@ -32,27 +37,34 @@ Allow: /
 # ============================================================
 User-agent: ClaudeBot
 Allow: /
+Disallow: /api/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /api/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /api/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /api/
 
 User-agent: claude-web
 Allow: /
+Disallow: /api/
 
 # ============================================================
 # 4) Perplexity
 # ============================================================
 User-agent: PerplexityBot
 Allow: /
+Disallow: /api/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /api/
 
 # ============================================================
 # 5) Google AI (Gemini / AI Overviews) und Apple Intelligence
@@ -60,27 +72,35 @@ Allow: /
 # ============================================================
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
 
 User-agent: Applebot
 Allow: /
+Disallow: /api/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /api/
 
 # ============================================================
-# 6) Weitere KI-/Daten-Crawler (Microsoft, Meta, Amazon, Common Crawl, Cohere)
+# 6) Weitere KI-/Daten-Crawler (Meta, Amazon, Common Crawl, Cohere)
+#    Microsoft Copilot nutzt den Bingbot, der unter Block 1 (*) fällt.
 # ============================================================
 User-agent: Amazonbot
 Allow: /
+Disallow: /api/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Disallow: /api/
 
 User-agent: CCBot
 Allow: /
+Disallow: /api/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /api/
 
 # ============================================================
 # Sitemap

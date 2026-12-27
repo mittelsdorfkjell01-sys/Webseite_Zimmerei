@@ -1,9 +1,18 @@
+// Details zu Fehlern landen nur im Server-Log, nie beim Besucher.
+const GENERIC_ERROR = 'Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie mich an: 0175 4954089.';
+
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { name, telefon, email, nachricht } = req.body;
+  const { name, telefon, email, nachricht, website } = req.body || {};
+
+  // Honeypot: Menschen sehen das Feld nicht. Ist es gefüllt, war es ein Bot.
+  // Erfolg vortäuschen, aber keine Mail senden.
+  if (website) {
+    return res.status(200).json({ success: true });
+  }
 
   if (!name || !telefon || !email || !nachricht) {
     return res.status(400).json({ error: 'Bitte alle Pflichtfelder ausfüllen.' });
@@ -55,16 +64,13 @@ module.exports = async function handler(req, res) {
 
     if (!response.ok) {
       console.error('Resend API Fehler:', response.status, JSON.stringify(data));
-      return res.status(500).json({
-        error: 'Fehler beim Senden.',
-        detail: data.message || data.name || JSON.stringify(data),
-      });
+      return res.status(500).json({ error: GENERIC_ERROR });
     }
 
     return res.status(200).json({ success: true });
   } catch (err) {
     console.error('Kontaktformular Fehler:', err.message);
-    return res.status(500).json({ error: 'Verbindungsfehler zur Mail-API.', detail: err.message });
+    return res.status(500).json({ error: GENERIC_ERROR });
   }
 };
 

@@ -298,12 +298,15 @@ body {
   gap: 36px;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 0.28s ease;
+  visibility: hidden;
+  transition: opacity 0.28s ease, visibility 0s linear 0.28s;
 }
 
 .mobile-menu.open {
   pointer-events: all;
   opacity: 1;
+  visibility: visible;
+  transition: opacity 0.28s ease, visibility 0s linear 0s;
 }
 
 .mobile-menu a {
@@ -649,25 +652,25 @@ body {
   height: 180px;
 }
 
-.projekt-images--equal picture {
+/* Zwei gleich große Bilder nebeneinander. Die Selektoren müssen mindestens
+   so spezifisch sein wie ".projekt-images picture:first-child" oben. */
+.projekt-images.projekt-images--equal picture,
+.projekt-images.projekt-images--equal picture:first-child,
+.projekt-images.projekt-images--equal picture:not(:first-child) {
   grid-column: auto;
   height: 340px;
 }
 
-.projekt-images.projekt-images--equal picture:first-child img {
+.projekt-images.projekt-images--sp picture:first-child img {
   object-position: 50% 95%;
 }
 
-.projekt-images.projekt-images--equal picture:last-child img {
+.projekt-images.projekt-images--sp picture:last-child img {
   object-position: 50% 0%;
 }
 
 @media (min-width: 1025px) {
-  .projekt-images.projekt-images--equal picture:first-child img {
-    object-position: 50% 0%;
-  }
-
-  .projekt-images.projekt-images--equal picture:last-child img {
+  .projekt-images.projekt-images--sp picture:first-child img {
     object-position: 50% 0%;
   }
 }
@@ -1158,15 +1161,17 @@ body {
 
   .projekt-images picture:not(:first-child) { height: 240px; }
 
-  .projekt-images--equal {
+  .projekt-images.projekt-images--equal {
     grid-template-columns: 1fr;
   }
 
-  .projekt-images--equal picture {
-    height: 220px;
+  .projekt-images.projekt-images--equal picture,
+  .projekt-images.projekt-images--equal picture:first-child,
+  .projekt-images.projekt-images--equal picture:not(:first-child) {
+    height: 240px;
   }
 
-  .projekt-images--equal picture:last-child img {
+  .projekt-images.projekt-images--sp picture:last-child img {
     object-position: top;
   }
 
@@ -1183,4 +1188,13 @@ body {
   .page-hero { padding: 120px 0 56px; }
 
   .legal-content { padding: 52px 0 72px; }
+}
+
+/* Spamschutz-Feld (Honeypot): für Menschen unsichtbar */
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
