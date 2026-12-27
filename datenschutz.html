@@ -4,26 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#F7F4EF">
   <title>Datenschutzerklärung – Zimmerei Mittelsdorf Kiel</title>
   <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://zimmerei-mittelsdorf.de/datenschutz.html">
 
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="favicon-180.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- NAVIGATION -->
   <header class="nav scrolled" id="nav" role="banner">
-    <a href="index.html" class="nav-logo" aria-label="Zimmerei Mittelsdorf – Startseite">Zimmerei Mittelsdorf</a>
+    <a href="/" class="nav-logo" aria-label="Zimmerei Mittelsdorf – Startseite">
+      <img src="logo.webp" alt="Zimmerei Mittelsdorf Logo" class="nav-logo-img" width="320" height="213">
+      <span class="nav-logo-text">
+        Zimmerei Mittelsdorf
+        <span class="nav-logo-tagline">Natürlich bauen. Ehrlich handwerken.</span>
+      </span>
+    </a>
 
     <nav class="nav-right" aria-label="Hauptnavigation">
       <ul class="nav-links">
-        <li><a href="index.html#leistungen">Leistungen</a></li>
-        <li><a href="index.html#projekte">Projekte</a></li>
-        <li><a href="index.html#ueber-uns">Über uns</a></li>
-        <li><a href="index.html#kontakt">Kontakt</a></li>
+        <li><a href="/#leistungen">Leistungen</a></li>
+        <li><a href="/#ueber-uns">Über mich</a></li>
+        <li><a href="/#projekte">Projekte</a></li>
+        <li><a href="/#kontakt">Kontakt</a></li>
       </ul>
-      <a href="tel:+491754954089" class="nav-tel" aria-label="Jetzt anrufen">0175 4954089</a>
+      <a href="tel:+491754954089" class="nav-tel">0175 4954089</a>
     </nav>
 
     <button class="hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
@@ -33,11 +43,18 @@
     </button>
   </header>
 
-  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true">
-    <a href="index.html#leistungen" class="mobile-nav-link">Leistungen</a>
-    <a href="index.html#projekte"   class="mobile-nav-link">Projekte</a>
-    <a href="index.html#ueber-uns"  class="mobile-nav-link">Über uns</a>
-    <a href="index.html#kontakt"    class="mobile-nav-link">Kontakt</a>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile Navigation" aria-hidden="true" inert>
+    <button class="mobile-close" id="mobile-close" aria-label="Menü schließen">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="4" y1="4" x2="20" y2="20"/>
+        <line x1="20" y1="4" x2="4" y2="20"/>
+      </svg>
+    </button>
+    <a href="/" class="mobile-nav-link">Startseite</a>
+    <a href="/#leistungen" class="mobile-nav-link">Leistungen</a>
+    <a href="/#ueber-uns"  class="mobile-nav-link">Über mich</a>
+    <a href="/#projekte"   class="mobile-nav-link">Projekte</a>
+    <a href="/#kontakt"    class="mobile-nav-link">Kontakt</a>
     <a href="tel:+491754954089" class="mobile-tel">0175 4954089</a>
   </nav>
 
@@ -58,7 +75,7 @@
 
       <h2>1. Verantwortlicher</h2>
       <p>
-        Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br><br>
+        Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) bin ich:<br><br>
         Jan Mittelsdorf<br>
         Zimmerei Mittelsdorf<br>
         Adolfstraße 51<br>
@@ -67,76 +84,73 @@
         E-Mail: <a href="mailto:zimmerei-mittelsdorf@t-online.de">zimmerei-mittelsdorf@t-online.de</a>
       </p>
 
-      <h2>2. Erhebung und Speicherung personenbezogener Daten</h2>
-
-      <h3>Beim Besuch der Website</h3>
+      <h2>2. Überblick</h2>
       <p>
-        Beim Aufrufen unserer Website werden durch den auf Ihrem Endgerät zum Einsatz kommenden Browser
-        automatisch Informationen an den Server unserer Website gesendet. Diese Informationen werden
-        temporär in einem sogenannten Logfile gespeichert. Folgende Informationen werden dabei ohne Ihr
-        Zutun erfasst und bis zur automatisierten Löschung gespeichert:
+        Diese Website setzt keine Cookies, kein Tracking und keine Analyse-Werkzeuge ein. Es werden
+        keine Inhalte von Drittanbietern wie Google Fonts, Karten oder Videos geladen. Schriften,
+        Bilder und Skripte werden ausschließlich vom eigenen Webserver ausgeliefert. Die Verbindung
+        ist per TLS (HTTPS) verschlüsselt.
+      </p>
+
+      <h2>3. Hosting und Server-Logfiles</h2>
+      <p>
+        Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA,
+        gehostet. Beim Aufruf der Website verarbeitet Vercel automatisch Daten, die Ihr Browser
+        übermittelt, und speichert sie kurzzeitig in Logfiles:
       </p>
       <ul>
-        <li>IP-Adresse des anfragenden Rechners</li>
+        <li>IP-Adresse des anfragenden Geräts</li>
         <li>Datum und Uhrzeit des Zugriffs</li>
         <li>Name und URL der abgerufenen Datei</li>
         <li>Website, von der aus der Zugriff erfolgt (Referrer-URL)</li>
-        <li>Verwendeter Browser und ggf. das Betriebssystem Ihres Rechners sowie der Name Ihres Access-Providers</li>
+        <li>Verwendeter Browser und ggf. das Betriebssystem</li>
       </ul>
       <p>
-        Die genannten Daten werden durch uns zu folgenden Zwecken verarbeitet: Gewährleistung eines
-        reibungslosen Verbindungsaufbaus der Website, Gewährleistung einer komfortablen Nutzung unserer
-        Website, Auswertung der Systemsicherheit und -stabilität sowie zu weiteren administrativen Zwecken.
+        Ich benötige diese Daten, um die Website technisch bereitzustellen, sie stabil und sicher zu
+        betreiben und Angriffe abzuwehren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; mein
+        berechtigtes Interesse liegt in einem sicheren und zuverlässigen Betrieb der Website.
       </p>
       <p>
-        Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 S. 1 lit. f DSGVO. Unser
-        berechtigtes Interesse folgt aus den oben aufgelisteten Zwecken.
-      </p>
-
-      <h3>Kontaktformular und E-Mail-Kontakt</h3>
-      <p>
-        Wenn Sie uns per Kontaktformular oder E-Mail Anfragen zukommen lassen, werden Ihre Angaben aus
-        dem Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung der
-        Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne
-        Ihre Einwilligung weiter.
-      </p>
-      <p>
-        Rechtsgrundlage für die Verarbeitung der Daten ist bei Vorliegen einer Einwilligung des Nutzers
-        Art. 6 Abs. 1 lit. a DSGVO. Rechtsgrundlage für die Verarbeitung der Daten, die im Zuge einer
-        Übersendung einer E-Mail übermittelt werden, ist Art. 6 Abs. 1 lit. f DSGVO. Zielt der
-        E-Mail-Kontakt auf den Abschluss eines Vertrages ab, so ist zusätzliche Rechtsgrundlage für die
-        Verarbeitung Art. 6 Abs. 1 lit. b DSGVO.
-      </p>
-      <p>
-        Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns, bis Sie uns zur Löschung
-        auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung
-        entfällt (z. B. nach abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende gesetzliche Bestimmungen
-        — insbesondere Aufbewahrungsfristen — bleiben unberührt.
+        Vercel verarbeitet die Daten in meinem Auftrag (Art. 28 DSGVO). Dabei können Daten in die
+        USA übermittelt werden. Die Übermittlung stützt sich auf das EU-US Data Privacy Framework
+        bzw. auf die EU-Standardvertragsklauseln (Art. 45, 46 DSGVO). Weitere Informationen:
+        <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">vercel.com/legal/privacy-policy</a>.
       </p>
 
-      <h2>3. Google Fonts</h2>
+      <h2>4. Kontaktformular und E-Mail-Kontakt</h2>
       <p>
-        Diese Seite nutzt zur einheitlichen Darstellung von Schriftarten sogenannte Google Fonts, die von
-        Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA, bereitgestellt werden. Die
-        Einbindung erfolgt durch einen Serveraufruf bei Google (in der Regel in den USA). Hierdurch erlangt
-        Google Kenntnis darüber, dass unsere Website über Ihre IP-Adresse aufgerufen wurde.
+        Wenn Sie mir über das Kontaktformular oder per E-Mail eine Anfrage schicken, verarbeite ich
+        Ihre Angaben (Name, Telefonnummer, E-Mail-Adresse und Ihre Nachricht), um die Anfrage zu
+        bearbeiten und Rückfragen zu beantworten. Ich gebe diese Daten nicht ohne Ihre Einwilligung
+        an Dritte weiter, mit Ausnahme der unten genannten technischen Dienstleister.
       </p>
       <p>
-        Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse liegt in der
-        einheitlichen und technisch einwandfreien Darstellung unseres Online-Angebots. Sofern eine
-        entsprechende Einwilligung abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage
-        von Art. 6 Abs. 1 lit. a DSGVO.
+        Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn Ihre Anfrage mit einem Vertrag oder
+        einem Angebot zusammenhängt. In allen anderen Fällen ist Rechtsgrundlage Ihre Einwilligung
+        (Art. 6 Abs. 1 lit. a DSGVO), die Sie mit dem Absenden des Formulars erteilen, sowie mein
+        berechtigtes Interesse an der Beantwortung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO).
       </p>
       <p>
-        Weitere Informationen zu Google Fonts finden Sie unter
-        <a href="https://developers.google.com/fonts/faq" target="_blank" rel="noopener noreferrer">developers.google.com/fonts/faq</a>
-        und in der Datenschutzerklärung von Google:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.
+        <strong>Versand über Resend:</strong> Die Formulardaten werden über den E-Mail-Dienst Resend
+        (Plus Five Five, Inc., USA) als E-Mail an mich zugestellt. Resend verarbeitet die Daten in
+        meinem Auftrag (Art. 28 DSGVO). Dabei können Daten in die USA übermittelt werden. Die
+        Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. auf die
+        EU-Standardvertragsklauseln (Art. 45, 46 DSGVO). Weitere Informationen:
+        <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">resend.com/legal/privacy-policy</a>.
+      </p>
+      <p>
+        <strong>E-Mail-Postfach:</strong> Anfragen gehen in mein E-Mail-Postfach bei T-Online
+        (Telekom Deutschland GmbH, Bonn).
+      </p>
+      <p>
+        Ich speichere Ihre Angaben, bis Ihre Anfrage abschließend bearbeitet ist, Sie die Löschung
+        verlangen oder Ihre Einwilligung widerrufen. Gesetzliche Aufbewahrungsfristen, etwa für
+        Angebote und Rechnungen, bleiben unberührt.
       </p>
 
-      <h2>4. Ihre Rechte als betroffene Person</h2>
+      <h2>5. Ihre Rechte als betroffene Person</h2>
       <p>
-        Hinsichtlich der Sie betreffenden personenbezogenen Daten haben Sie gegenüber uns folgende Rechte:
+        Hinsichtlich der Sie betreffenden personenbezogenen Daten haben Sie mir gegenüber folgende Rechte:
       </p>
       <ul>
         <li><strong>Recht auf Auskunft</strong> (Art. 15 DSGVO)</li>
@@ -147,21 +161,20 @@
         <li><strong>Recht auf Widerspruch gegen die Verarbeitung</strong> (Art. 21 DSGVO)</li>
       </ul>
       <p>
-        Zur Geltendmachung Ihrer Rechte wenden Sie sich bitte an:
+        Um Ihre Rechte geltend zu machen, schreiben Sie mir bitte an:
         <a href="mailto:zimmerei-mittelsdorf@t-online.de">zimmerei-mittelsdorf@t-online.de</a>
       </p>
 
-      <h2>5. Widerrufsrecht bei Einwilligungen</h2>
+      <h2>6. Widerruf Ihrer Einwilligung</h2>
       <p>
-        Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie
-        können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum
-        Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.
+        Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Die
+        Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt davon unberührt.
       </p>
 
-      <h2>6. Beschwerderecht bei der Aufsichtsbehörde</h2>
+      <h2>7. Beschwerderecht bei der Aufsichtsbehörde</h2>
       <p>
-        Im Falle von Verstößen gegen die DSGVO steht Ihnen ein Beschwerderecht bei einer
-        Aufsichtsbehörde zu. Zuständige Aufsichtsbehörde für Schleswig-Holstein ist:
+        Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen die DSGVO verstößt, können
+        Sie sich bei einer Aufsichtsbehörde beschweren (Art. 77 DSGVO). Zuständig für mich ist:
       </p>
       <p>
         Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD)<br>
@@ -172,12 +185,11 @@
         <a href="https://www.datenschutzzentrum.de" target="_blank" rel="noopener noreferrer">www.datenschutzzentrum.de</a>
       </p>
 
-      <h2>7. Aktualität dieser Datenschutzerklärung</h2>
+      <h2>8. Stand dieser Datenschutzerklärung</h2>
       <p>
-        Diese Datenschutzerklärung ist aktuell gültig und hat den Stand Mai 2025. Durch die
-        Weiterentwicklung unserer Website und Angebote oder aufgrund geänderter gesetzlicher bzw.
-        behördlicher Vorgaben kann es notwendig werden, diese Datenschutzerklärung zu ändern. Die
-        jeweils aktuelle Datenschutzerklärung kann jederzeit auf dieser Seite abgerufen werden.
+        Stand: Dezember 2026. Wenn sich die Website, meine Angebote oder die gesetzlichen Vorgaben
+        ändern, passe ich diese Datenschutzerklärung an. Die aktuelle Fassung finden Sie jederzeit
+        auf dieser Seite.
       </p>
 
     </div>
@@ -192,7 +204,7 @@
         <p class="footer-logo">Zimmerei Mittelsdorf</p>
         <p class="footer-slogan">Natürlich bauen. Ehrlich handwerken.</p>
         <div class="footer-contact">
-          <p>Kiel, Schleswig-Holstein</p>
+          <p>Adolfstraße 51, 24105 Kiel<br>Schleswig-Holstein</p>
           <p><a href="tel:+491754954089">0175 4954089</a></p>
           <p><a href="mailto:zimmerei-mittelsdorf@t-online.de">zimmerei-mittelsdorf@t-online.de</a></p>
         </div>
@@ -201,20 +213,20 @@
       <nav class="footer-nav" aria-label="Footer-Navigation">
         <p class="footer-nav-label">Navigation</p>
         <ul>
-          <li><a href="index.html#leistungen">Leistungen</a></li>
-          <li><a href="index.html#projekte">Projekte</a></li>
-          <li><a href="index.html#ueber-uns">Über uns</a></li>
-          <li><a href="index.html#kontakt">Kontakt</a></li>
+          <li><a href="/#leistungen">Leistungen</a></li>
+          <li><a href="/#ueber-uns">Über mich</a></li>
+          <li><a href="/#projekte">Projekte</a></li>
+          <li><a href="/#kontakt">Kontakt</a></li>
         </ul>
       </nav>
 
     </div>
 
     <div class="footer-bottom">
-      <span class="footer-copyright">© 2025 Zimmerei Mittelsdorf</span>
+      <span class="footer-copyright">© 2026 Zimmerei Mittelsdorf</span>
       <div class="footer-legal">
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
+        <a href="/impressum.html">Impressum</a>
+        <a href="/datenschutz.html">Datenschutz</a>
       </div>
     </div>
   </footer>
